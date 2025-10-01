@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Arquivos de Shapefile
+*.shp
+*.shx
+*.dbf
+*.prj
+*.sbn
+*.sbx
+*.fbn
+*.fbx
+*.ain
+*.aih
+*.ixs
+*.mxs
+*.atx
+*.cpg
+*.xml
+*.shp.lock
+
+# Pasta gerada pelo script (outputs)
+marem_convertidos/
+
+# Arquivos de dados processados
+*.geojson
+*.csv
+*.xlsx
+*.xls
+
+# Relatórios gerados
+relatorio_conversao.txt
+
+# Pasta de saída dos arquivos convertidos
+MAREM_CONVERTIDO/
+
+# Arquivos temporários de geometria
+geometry_wkt_*/
+
+# Configurações de IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Arquivos de backup
+*.bak
+*.backup
+
+# Arquivos temporários do Windows
+Thumbs.db
+Desktop.ini
+
+# Arquivos temporários do sistema
+.DS_Store
+*~
